@@ -78,7 +78,7 @@ Quartz 5 aims for full compatibility with Obsidian's core features:
 - **Obsidian URI links** — marked with CSS class for custom styling
 - **Footnotes** — via the GitHub Flavored Markdown plugin
 
-See [[Obsidian compatibility]] for the full list.
+See [[obsidian-compatibility]] for the full list.
 
 ## Page Type System
 
@@ -190,4 +190,4 @@ If you built plugins for v4, the development model has changed significantly:
 - Plugins can ship **components**, **frames**, **stylesheets**, and **client scripts**
 - A **plugin template** is available at [quartz-community/plugin-template](https://github.com/quartz-community/plugin-template)
 
-See [[making plugins]] for the full guide.
+See [[making-plugins]] for the full guide.

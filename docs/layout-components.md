@@ -191,4 +191,4 @@ type ConditionalRenderConfig = {
 ```
 
 > [!tip]
-> You can also register custom conditions for use in YAML by calling `registerCondition()` in a plugin's initialization code. See [[making plugins]] for more details.
+> You can also register custom conditions for use in YAML by calling `registerCondition()` in a plugin's initialization code. See [[making-plugins]] for more details.

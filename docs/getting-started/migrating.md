@@ -93,7 +93,7 @@ Key changes:
 
 If your v4 site had URLs with uppercase letters, those URLs will return 404 errors after upgrading to v5. This also affects search engine indexing, since Google treats URLs as [case-sensitive](https://developers.google.com/search/docs/crawling-indexing/url-structure).
 
-The [[AliasRedirects]] plugin (enabled by default) automatically handles this. During build, it detects files whose original path contained uppercase characters and generates redirect pages at the old URLs. These redirect pages include proper SEO signals (`<link rel="canonical">`, `<meta http-equiv="refresh">`, `<meta name="robots" content="noindex">`) so that search engines transfer ranking to the new lowercase URLs.
+The [[aliasredirects]] plugin (enabled by default) automatically handles this. During build, it detects files whose original path contained uppercase characters and generates redirect pages at the old URLs. These redirect pages include proper SEO signals (`<link rel="canonical">`, `<meta http-equiv="refresh">`, `<meta name="robots" content="noindex">`) so that search engines transfer ranking to the new lowercase URLs.
 
 No manual configuration is needed — the plugin is enabled by default and the case redirect behavior is on by default. If you want to disable it, set `enableCaseRedirects: false` in the plugin options:
 
@@ -222,7 +222,7 @@ If you're coming from Quartz 3 (the Hugo-based version), follow the same steps a
 
 - Update your deploy scripts — see the [[hosting]] guide.
 - Ensure your default branch on GitHub is updated to `v5`.
-- [[folder and tag listings|Folder and tag listings]] have changed:
+- [[folder-and-tag-listings|Folder and tag listings]] have changed:
   - Folder descriptions go under `content/<folder-name>/index.md`
   - Tag descriptions go under `content/tags/<tag-name>.md`
 - Custom CSS may need updates if you depended on specific HTML hierarchy or class names from Quartz 3.

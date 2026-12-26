@@ -14,7 +14,7 @@ Interactive graph visualization.
 > [!note]
 > For information on how to add, remove or configure plugins, see the [[configuration#Plugins|Configuration]] page.
 
-See [[graph view]] for detailed usage information.
+See [[graph-view]] for detailed usage information.
 
 ## Configuration
 

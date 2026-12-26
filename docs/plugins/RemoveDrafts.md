@@ -9,7 +9,7 @@ enabled: true
 required: false
 ---
 
-This plugin filters out content from your vault, so that only finalized content is made available. This prevents [[private pages]] from being published. By default, it filters out all pages with `draft: true` in the frontmatter and leaves all other pages intact.
+This plugin filters out content from your vault, so that only finalized content is made available. This prevents [[private-pages]] from being published. By default, it filters out all pages with `draft: true` in the frontmatter and leaves all other pages intact.
 
 > [!note]
 > For information on how to add, remove or configure plugins, see the [[configuration#Plugins|Configuration]] page.

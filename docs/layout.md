@@ -165,7 +165,7 @@ Fields defined in `defaults` can be overridden by specific entries in `byPageTyp
 
 Community component plugins are installed via `npx quartz plugin add github:quartz-community/<name>`. See [[layout-components]] for built-in layout utilities (Flex, MobileOnly, DesktopOnly, etc.).
 
-You can also checkout the guide on [[creating components]] if you're interested in further customizing the behaviour of Quartz.
+You can also checkout the guide on [[creating-components]] if you're interested in further customizing the behaviour of Quartz.
 
 ### Page Frames
 
@@ -205,7 +205,7 @@ There are two ways to provide custom frames:
 
 **1. Plugin-provided frames (recommended for reusable frames):**
 
-Plugins can ship their own frames by declaring them in `package.json` and exporting them from a `./frames` subpath. See [[making plugins#Providing Custom Frames|the plugin guide]] for details. When a plugin with frames is installed, its frames are automatically registered in the Frame Registry and available by name.
+Plugins can ship their own frames by declaring them in `package.json` and exporting them from a `./frames` subpath. See [[making-plugins#Providing Custom Frames|the plugin guide]] for details. When a plugin with frames is installed, its frames are automatically registered in the Frame Registry and available by name.
 
 **2. Core frames (for project-specific frames):**
 

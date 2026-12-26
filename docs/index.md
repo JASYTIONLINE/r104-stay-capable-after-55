@@ -54,11 +54,11 @@ npx quartz build --serve
 
 ## 🔧 Features
 
-- [[Obsidian compatibility]], [[full-text search]], [[graph view]], [[wikilinks|wikilinks, transclusions]], [[plugins/Backlinks]], [[features/Latex|Latex]], [[syntax highlighting]], [[popover previews]], [[Docker Support]], [[i18n|internationalization]], [[features/comments|comments]] and [many more](./features/) right out of the box
+- [[obsidian-compatibility]], [[full-text-search]], [[graph-view]], [[wikilinks|wikilinks, transclusions]], [[plugins/backlinks]], [[features/latex|Latex]], [[syntax-highlighting]], [[popover-previews]], [[docker-support]], [[i18n|internationalization]], [[features/comments|comments]] and [many more](./features/) right out of the box
 - Hot-reload on configuration edits and incremental rebuilds for content edits
-- Simple JSX layouts and [[creating components|page components]]
-- [[SPA Routing|Ridiculously fast page loads]] and tiny bundle sizes
-- Fully-customizable parsing, filtering, and page generation through [[making plugins|plugins]]
+- Simple JSX layouts and [[creating-components|page components]]
+- [[spa-routing|Ridiculously fast page loads]] and tiny bundle sizes
+- Fully-customizable parsing, filtering, and page generation through [[making-plugins|plugins]]
 
 For a comprehensive list of features, visit the [features page](./features/). You can read more about the _why_ behind these features on the [[philosophy]] page and a technical overview on the [[architecture]] page.
 

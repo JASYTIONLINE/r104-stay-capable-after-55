@@ -7,7 +7,7 @@ title: Making your own plugins
 
 Quartz's plugins are a series of transformations over content. This is illustrated in the diagram of the processing pipeline below:
 
-![[quartz transform pipeline.png]]
+![[quartz-transform-pipeline.png]]
 
 All plugins are defined as a function that takes in a single parameter for options `type OptionType = object | undefined` and return an object that corresponds to the type of plugin it is.
 
@@ -319,7 +319,7 @@ This is a thin wrapper around writing to the appropriate output folder and ensur
 
 If you are creating an emitter plugin that needs to render components, there are three more things to be aware of:
 
-- Your component should use `getQuartzComponents` to declare a list of `QuartzComponents` that it uses to construct the page. See the page on [[creating components]] for more information.
+- Your component should use `getQuartzComponents` to declare a list of `QuartzComponents` that it uses to construct the page. See the page on [[creating-components]] for more information.
 - You can use the `renderPage` function defined in `@quartz-community/utils` to render Quartz components into HTML.
 - If you need to render an HTML AST to JSX, you can use the `htmlToJsx` function from `@quartz-community/utils`.
 
@@ -743,6 +743,6 @@ npx quartz plugin prune --dry-run
 
 ## Component Plugins
 
-For plugins that provide visual components (like Explorer, Graph, Search), see the [[creating components|creating component plugins]] guide.
+For plugins that provide visual components (like Explorer, Graph, Search), see the [[creating-components|creating component plugins]] guide.
 
-Component-only plugins (those with `"category": ["component"]` in their manifest) are loaded via side-effect import rather than a factory function. If your component-only plugin needs to receive user options from `quartz.config.yaml`, export an `init(options)` function — see [[creating components#Receiving YAML Options in Component-Only Plugins|receiving YAML options]] for details.
+Component-only plugins (those with `"category": ["component"]` in their manifest) are loaded via side-effect import rather than a factory function. If your component-only plugin needs to receive user options from `quartz.config.yaml`, export an `init(options)` function — see [[creating-components#Receiving YAML Options in Component-Only Plugins|receiving YAML options]] for details.

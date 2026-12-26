@@ -9,14 +9,14 @@ enabled: true
 required: true
 ---
 
-This plugin parses links and processes them to point to the right places. It is also needed for embedded links (like images). See [[Obsidian compatibility]] for more information.
+This plugin parses links and processes them to point to the right places. It is also needed for embedded links (like images). See [[obsidian-compatibility]] for more information.
 
 > [!note]
 > For information on how to add, remove or configure plugins, see the [[configuration#Plugins|Configuration]] page.
 
 This plugin accepts the following configuration options:
 
-- `markdownLinkResolution`: Sets the strategy for resolving Markdown paths, can be `"absolute"` (default), `"relative"` or `"shortest"`. You should use the same setting here as in [[Obsidian compatibility|Obsidian]].
+- `markdownLinkResolution`: Sets the strategy for resolving Markdown paths, can be `"absolute"` (default), `"relative"` or `"shortest"`. You should use the same setting here as in [[obsidian-compatibility|Obsidian]].
   - `absolute`: Path relative to the root of the content folder.
   - `relative`: Path relative to the file you are linking from.
   - `shortest`: Name of the file. If this isn't enough to identify the file, use the full absolute path.

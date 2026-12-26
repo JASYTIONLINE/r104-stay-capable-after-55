@@ -10,7 +10,7 @@ enabled: true
 required: true
 ---
 
-The NoteProperties plugin is documented under [[Frontmatter]].
+The NoteProperties plugin is documented under [[frontmatter]].
 
 > [!note]
 > For information on how to add, remove or configure plugins, see the [[configuration#Plugins|Configuration]] page.

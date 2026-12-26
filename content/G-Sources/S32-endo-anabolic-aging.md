@@ -1,6 +1,6 @@
 # S32 — Endo & Nourmahnad (2020)
 
-**Category:** [[G-Sources/index|G — Sources]]
+**Category:** [[g-sources/index|G — Sources]]
 **Supports:** A · F
 **Type:** Scholarly (peer-reviewed review)
 
@@ -12,14 +12,14 @@ Endo, Y., & Nourmahnad, A. (2020). Optimizing skeletal muscle anabolic response 
 
 ## Annotation
 
-This peer-reviewed *Frontiers* review explains why the same lifting stimulus often builds less muscle after midlife: aging blunts the anabolic response to resistance training and nutrition compared with younger adults. It covers age-related shifts in muscle protein synthesis, inflammatory and hormonal context, and why progressive loading plus adequate protein matter more—not less—as the body changes. It is valuable because it names a concrete physiological reason the old mid-40s regimen can stall: metabolism and muscle remodeling are not the same game after 50. Athletes who still train hard but see diminishing returns will benefit most. Limitation: much of the clinical framing targets older adults broadly, not only masters or tactical athletes; pair it with [[G-Sources/S04-fragala-nsca-older-adults|Fragala]] for programming and [[G-Sources/S11-strasser-older-athletes|Strasser]] for older-athlete fuel. Use beside [Field Manual (FM) 7-22](https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44522-FM_7-22-002-WEB-7.pdf) · [[G-Sources/S15-fm-7-22-h2f|note]] as evidence that lifestyle demand must adapt to an aging physiology.
+This peer-reviewed *Frontiers* review explains why the same lifting stimulus often builds less muscle after midlife: aging blunts the anabolic response to resistance training and nutrition compared with younger adults. It covers age-related shifts in muscle protein synthesis, inflammatory and hormonal context, and why progressive loading plus adequate protein matter more—not less—as the body changes. It is valuable because it names a concrete physiological reason the old mid-40s regimen can stall: metabolism and muscle remodeling are not the same game after 50. Athletes who still train hard but see diminishing returns will benefit most. Limitation: much of the clinical framing targets older adults broadly, not only masters or tactical athletes; pair it with [[g-sources/s04-fragala-nsca-older-adults|Fragala]] for programming and [[g-sources/s11-strasser-older-athletes|Strasser]] for older-athlete fuel. Use beside [Field Manual (FM) 7-22](https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44522-FM_7-22-002-WEB-7.pdf) · [[g-sources/s15-fm-7-22-h2f|note]] as evidence that lifestyle demand must adapt to an aging physiology.
 
 ## See also
 
-- [[G-Sources/S33-obryan-bone-strength|O’Bryan et al. (2022)]] — strength and bone mineral density with progressive RT
-- [[G-Sources/S01-mckendry-master-athletes|McKendry et al. (2018)]] — still-training master athletes
-- [[F-Takeaways/index|Takeaways]] · [[A-Introduction/index|Introduction]] · [[index|Home]]
+- [[g-sources/s33-obryan-bone-strength|O’Bryan et al. (2022)]] — strength and bone mineral density with progressive RT
+- [[g-sources/s01-mckendry-master-athletes|McKendry et al. (2018)]] — still-training master athletes
+- [[f-takeaways/index|Takeaways]] · [[a-introduction/index|Introduction]] · [[r2060-stay-capable-after-55/content/g-sources/index|Home]]
 
 ---
 
-**Up:** [[G-Sources/index|Sources]]
+**Up:** [[g-sources/index|Sources]]

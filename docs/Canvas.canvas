@@ -73,7 +73,7 @@
     {
       "id": "file-node-demo",
       "type": "file",
-      "file": "plugins/CanvasPage.md",
+      "file": "plugins/canvaspage.md",
       "x": 400,
       "y": 500,
       "width": 360,

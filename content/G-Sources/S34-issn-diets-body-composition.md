@@ -1,6 +1,6 @@
 # S34 — ISSN diets and body composition position stand (2017)
 
-**Category:** [[G-Sources/index|G — Sources]]
+**Category:** [[g-sources/index|G — Sources]]
 **Supports:** D
 **Type:** Professional / scholarly position stand
 
@@ -12,13 +12,13 @@ Aragon, A. A., Schoenfeld, B. J., Wildman, R., Kleiner, S., VanDusseldorp, T., T
 
 ## Annotation
 
-This ISSN position stand reviews how energy surplus, energy deficit, and macronutrient distribution interact with fat loss and lean-mass goals in exercising people. It covers the “goal first, then calories and macros” logic needed to turn nutrition into a training support system rather than a trend diet. It is valuable as the body-composition planning spine beside the protein-specific ISSN stand. Athletes after 55 choosing among fat loss, muscle gain, or maintenance will benefit most when they also apply older-athlete protein and micronutrient framing from [[G-Sources/S11-strasser-older-athletes|Strasser]] and protein dosing from [[G-Sources/S28-issn-protein-stand|ISSN protein]]. It is not a meal-plan app and not midlife-specific by itself.
+This ISSN position stand reviews how energy surplus, energy deficit, and macronutrient distribution interact with fat loss and lean-mass goals in exercising people. It covers the “goal first, then calories and macros” logic needed to turn nutrition into a training support system rather than a trend diet. It is valuable as the body-composition planning spine beside the protein-specific ISSN stand. Athletes after 55 choosing among fat loss, muscle gain, or maintenance will benefit most when they also apply older-athlete protein and micronutrient framing from [[g-sources/s11-strasser-older-athletes|Strasser]] and protein dosing from [[g-sources/s28-issn-protein-stand|ISSN protein]]. It is not a meal-plan app and not midlife-specific by itself.
 
 ## See also
 
-- [[G-Sources/S28-issn-protein-stand|ISSN protein stand]] · [[G-Sources/S11-strasser-older-athletes|Strasser]]
-- [[G-Sources/S12-verreijen-protein-weight-loss|Verreijen]] · [[G-Sources/S35-mifflin-st-jeor|Mifflin–St Jeor]] · [[G-Sources/S36-nih-ods-nutrient-recs|NIH ODS]] · [[D-Nutrition/index|Nutrition]] · [[index|Home]]
+- [[g-sources/s28-issn-protein-stand|ISSN protein stand]] · [[g-sources/s11-strasser-older-athletes|Strasser]]
+- [[g-sources/s12-verreijen-protein-weight-loss|Verreijen]] · [[g-sources/s35-mifflin-st-jeor|Mifflin–St Jeor]] · [[g-sources/s36-nih-ods-nutrient-recs|NIH ODS]] · [[d-nutrition/index|Nutrition]] · [[r2060-stay-capable-after-55/content/g-sources/index|Home]]
 
 ---
 
-**Up:** [[G-Sources/index|Sources]]
+**Up:** [[g-sources/index|Sources]]

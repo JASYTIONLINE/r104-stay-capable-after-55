@@ -14,7 +14,7 @@ Full-text search functionality.
 > [!note]
 > For information on how to add, remove or configure plugins, see the [[configuration#Plugins|Configuration]] page.
 
-See [[full-text search]] for detailed usage information.
+See [[full-text-search]] for detailed usage information.
 
 ## Configuration
 

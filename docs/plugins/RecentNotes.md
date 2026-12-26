@@ -14,7 +14,7 @@ Shows recently modified notes.
 > [!note]
 > For information on how to add, remove or configure plugins, see the [[configuration#Plugins|Configuration]] page.
 
-See [[recent notes]] for detailed usage information.
+See [[recent-notes]] for detailed usage information.
 
 ## Configuration
 

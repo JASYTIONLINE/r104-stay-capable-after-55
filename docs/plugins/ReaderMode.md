@@ -15,7 +15,7 @@ Distraction-free reading mode.
 > [!note]
 > For information on how to add, remove or configure plugins, see the [[configuration#Plugins|Configuration]] page.
 
-See [[reader mode]] for detailed usage information.
+See [[reader-mode]] for detailed usage information.
 
 ## Configuration
 

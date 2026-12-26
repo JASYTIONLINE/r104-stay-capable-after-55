@@ -1,6 +1,6 @@
 # S01 — McKendry et al. (2018)
 
-**Category:** [[G-Sources/index|G — Sources]]
+**Category:** [[g-sources/index|G — Sources]]
 **Supports:** A · F
 **Type:** Scholarly
 
@@ -12,13 +12,13 @@ McKendry, J., Breen, L., Shad, B. J., & Greig, C. A. (2018). Muscle morphology a
 
 ## Annotation
 
-This source sits in Introduction as a **worked example** of research that studied people who kept training—not sedentary-only samples. The peer-reviewed systematic review and meta-analyses examine chronically trained master athletes and how long-term training relates to muscle size, structure, and performance across training modes. It covers evidence drawn from people who kept training well into their 50s and beyond. Athletes after 55 and coaches who need still-training research will get the most from it. It offers little detail on combat or tactical sports, so pair practice-based martial arts sources under [[C-Exercise/index|Exercise]] when that context matters. Strength and dose questions that follow belong in [[C-Exercise/index|Exercise]] — start with [[G-Sources/S04-fragala-nsca-older-adults|Fragala]] and [[G-Sources/S02-borde-dose-response|Borde]]. Pair with [[G-Sources/S32-endo-anabolic-aging|Endo]] and [[G-Sources/S33-obryan-bone-strength|O’Bryan]] for midlife physiology beside still-training evidence.
+This source sits in Introduction as a **worked example** of research that studied people who kept training—not sedentary-only samples. The peer-reviewed systematic review and meta-analyses examine chronically trained master athletes and how long-term training relates to muscle size, structure, and performance across training modes. It covers evidence drawn from people who kept training well into their 50s and beyond. Athletes after 55 and coaches who need still-training research will get the most from it. It offers little detail on combat or tactical sports, so pair practice-based martial arts sources under [[c-exercise/index|Exercise]] when that context matters. Strength and dose questions that follow belong in [[c-exercise/index|Exercise]] — start with [[g-sources/s04-fragala-nsca-older-adults|Fragala]] and [[g-sources/s02-borde-dose-response|Borde]]. Pair with [[g-sources/s32-endo-anabolic-aging|Endo]] and [[g-sources/s33-obryan-bone-strength|O’Bryan]] for midlife physiology beside still-training evidence.
 
 ## See also
 
-- [[G-Sources/S32-endo-anabolic-aging|Endo & Nourmahnad (2020)]] · [[G-Sources/S33-obryan-bone-strength|O’Bryan et al. (2022)]]
-- [[G-Sources/S04-fragala-nsca-older-adults|Fragala et al. (2019)]] · [[F-Takeaways/index|Takeaways]] · [[index|Home]]
+- [[g-sources/s32-endo-anabolic-aging|Endo & Nourmahnad (2020)]] · [[g-sources/s33-obryan-bone-strength|O’Bryan et al. (2022)]]
+- [[g-sources/s04-fragala-nsca-older-adults|Fragala et al. (2019)]] · [[f-takeaways/index|Takeaways]] · [[r2060-stay-capable-after-55/content/g-sources/index|Home]]
 
 ---
 
-**Up:** [[G-Sources/index|Sources]]
+**Up:** [[g-sources/index|Sources]]

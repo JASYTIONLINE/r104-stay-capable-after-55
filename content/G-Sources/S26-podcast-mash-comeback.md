@@ -1,6 +1,6 @@
 # S26 — Travis Mash comeback podcast
 
-**Category:** [[G-Sources/index|G — Sources]]
+**Category:** [[g-sources/index|G — Sources]]
 **Supports:** B
 **Type:** Media (podcast episode)
 
@@ -11,13 +11,13 @@ Episode: https://podcasts.apple.com/ba/podcast/rebuilding-strength-and-purpose-t
 
 ## Annotation
 
-This *Barbell Shrugged* episode follows Travis Mash — a high-level strength athlete — rebuilding after hip replacement and years away from the platform, then returning to competition after 50. It covers the Rocky problem in real life: how a former high performer returns when the old body and the old identity no longer match, and what smarter training, recovery, sleep focus, and conditioning look like on the way back. It is valuable because it speaks to ex-athletes and serious trainees who want the old fire without pretending the layoff never happened. Former competitors, masters lifters, and occupational athletes restarting hard training will benefit most. It is strength-culture podcast media with commercial-adjacent framing, so triangulate methods with [[G-Sources/S04-fragala-nsca-older-adults|Fragala]], [American College of Sports Medicine (ACSM)](https://www.acsm.org) · [[G-Sources/S27-acsm-preparticipation-prep|prep]], and [[G-Sources/S13-walsh-athlete-sleep|Walsh]]. Let the [[B-Returning-to-active-lifestyle/index|return sources]] humble the timeline; let this episode show a long-game comeback is still possible.
+This *Barbell Shrugged* episode follows Travis Mash — a high-level strength athlete — rebuilding after hip replacement and years away from the platform, then returning to competition after 50. It covers the Rocky problem in real life: how a former high performer returns when the old body and the old identity no longer match, and what smarter training, recovery, sleep focus, and conditioning look like on the way back. It is valuable because it speaks to ex-athletes and serious trainees who want the old fire without pretending the layoff never happened. Former competitors, masters lifters, and occupational athletes restarting hard training will benefit most. It is strength-culture podcast media with commercial-adjacent framing, so triangulate methods with [[g-sources/s04-fragala-nsca-older-adults|Fragala]], [American College of Sports Medicine (ACSM)](https://www.acsm.org) · [[g-sources/s27-acsm-preparticipation-prep|prep]], and [[g-sources/s13-walsh-athlete-sleep|Walsh]]. Let the [[b-returning-to-active-lifestyle/index|return sources]] humble the timeline; let this episode show a long-game comeback is still possible.
 
 ## See also
 
-- [[G-Sources/S23-video-cleared-not-ready|Cleared ≠ ready]] · [[G-Sources/S24-video-too-much-too-soon|Too much too soon]]
-- [[G-Sources/S04-fragala-nsca-older-adults|Fragala]] · [[G-Sources/S13-walsh-athlete-sleep|Walsh]] · [[B-Returning-to-active-lifestyle/index|Returning to an active lifestyle]] · [[index|Home]]
+- [[g-sources/s23-video-cleared-not-ready|Cleared ≠ ready]] · [[g-sources/s24-video-too-much-too-soon|Too much too soon]]
+- [[g-sources/s04-fragala-nsca-older-adults|Fragala]] · [[g-sources/s13-walsh-athlete-sleep|Walsh]] · [[b-returning-to-active-lifestyle/index|Returning to an active lifestyle]] · [[r2060-stay-capable-after-55/content/g-sources/index|Home]]
 
 ---
 
-**Up:** [[G-Sources/index|Sources]]
+**Up:** [[g-sources/index|Sources]]

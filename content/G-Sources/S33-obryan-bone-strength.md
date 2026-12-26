@@ -1,6 +1,6 @@
 # S33 — O’Bryan et al. (2022)
 
-**Category:** [[G-Sources/index|G — Sources]]
+**Category:** [[g-sources/index|G — Sources]]
 **Supports:** A · C · F
 **Type:** Scholarly (peer-reviewed systematic review / meta-analysis)
 
@@ -12,14 +12,14 @@ O’Bryan, S. J., Giuliano, C., Woessner, M. N., Vogrin, S., Smith, C., Duque, G
 
 ## Annotation
 
-This *Sports Medicine* systematic review and meta-analysis asks whether progressive resistance training can slow age-related loss of both muscle strength and bone mineral density. It covers pooled trial evidence that training increases lower-limb strength and femur/hip bone density in older adults, with clearer certainty for strength than for every bone site. It is valuable because it ties two midlife fears—getting weaker and getting more brittle—to a single adaptation lever still available to people who train with purpose. Active adults after 55 who need evidence that hard training protects tissue, not just vanity metrics, will benefit most. Limitation: included trials often enroll adults 65+, so transfer carefully to mid-50s tactical or martial athletes; programming detail still belongs with [[G-Sources/S04-fragala-nsca-older-adults|Fragala]] and [[G-Sources/S02-borde-dose-response|Borde]]. Pair with [[G-Sources/S32-endo-anabolic-aging|Endo]] on anabolic resistance to show both the problem (blunted response) and a bone-and-strength reason to keep progressive loading in the plan.
+This *Sports Medicine* systematic review and meta-analysis asks whether progressive resistance training can slow age-related loss of both muscle strength and bone mineral density. It covers pooled trial evidence that training increases lower-limb strength and femur/hip bone density in older adults, with clearer certainty for strength than for every bone site. It is valuable because it ties two midlife fears—getting weaker and getting more brittle—to a single adaptation lever still available to people who train with purpose. Active adults after 55 who need evidence that hard training protects tissue, not just vanity metrics, will benefit most. Limitation: included trials often enroll adults 65+, so transfer carefully to mid-50s tactical or martial athletes; programming detail still belongs with [[g-sources/s04-fragala-nsca-older-adults|Fragala]] and [[g-sources/s02-borde-dose-response|Borde]]. Pair with [[g-sources/s32-endo-anabolic-aging|Endo]] on anabolic resistance to show both the problem (blunted response) and a bone-and-strength reason to keep progressive loading in the plan.
 
 ## See also
 
-- [[G-Sources/S32-endo-anabolic-aging|Endo & Nourmahnad (2020)]] — why the anabolic response changes with age
-- [[G-Sources/S04-fragala-nsca-older-adults|Fragala et al. (2019)]] — programming spine
-- [[F-Takeaways/index|Takeaways]] · [[A-Introduction/index|Introduction]] · [[index|Home]]
+- [[g-sources/s32-endo-anabolic-aging|Endo & Nourmahnad (2020)]] — why the anabolic response changes with age
+- [[g-sources/s04-fragala-nsca-older-adults|Fragala et al. (2019)]] — programming spine
+- [[f-takeaways/index|Takeaways]] · [[a-introduction/index|Introduction]] · [[r2060-stay-capable-after-55/content/g-sources/index|Home]]
 
 ---
 
-**Up:** [[G-Sources/index|Sources]]
+**Up:** [[g-sources/index|Sources]]

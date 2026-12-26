@@ -3,8 +3,8 @@ Quartz emits an RSS feed for all the content on your site by generating an `inde
 > [!info]
 > After deploying, the generated RSS link will be available at `https://${baseUrl}/index.xml` by default.
 >
-> The `index.xml` path can be customized by passing the `rssSlug` option to the [[ContentIndex]] plugin.
+> The `index.xml` path can be customized by passing the `rssSlug` option to the [[contentindex]] plugin.
 
 ## Configuration
 
-This functionality is provided by the [[ContentIndex]] plugin. See the plugin page for customization options.
+This functionality is provided by the [[contentindex]] plugin. See the plugin page for customization options.

@@ -9,11 +9,11 @@ Quartz supports rendering [Obsidian Bases](https://obsidian.md/changelog/2025-04
 > [!note]
 > For information on how to add, remove or configure plugins, see the [[configuration#Plugins|Configuration]] page.
 
-Bases support is provided by the [[BasesPage]] plugin. See the plugin page for configuration options, built-in views, the expression engine, and how to extend with custom views.
+Bases support is provided by the [[basespage]] plugin. See the plugin page for configuration options, built-in views, the expression engine, and how to extend with custom views.
 
 ## Demo
 
-![[Base.base]]
+![[base.base]]
 
 ## Customization
 

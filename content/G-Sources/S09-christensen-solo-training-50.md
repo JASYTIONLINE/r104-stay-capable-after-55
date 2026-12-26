@@ -1,6 +1,6 @@
 # S09 — Christensen, Solo Training 3 (2015)
 
-**Category:** [[G-Sources/index|G — Sources]]
+**Category:** [[g-sources/index|G — Sources]]
 **Supports:** C · F
 **Type:** Book
 
@@ -10,13 +10,13 @@ Christensen, L. W. (2015). *Solo training 3: 50 and older*. CreateSpace Independ
 
 ## Annotation
 
-This training book for martial artists 50 and older covers solo strength and conditioning (S&C), speed and power work, and injury-aware habits written after Christensen was well past 55. It covers practice from someone who kept training and teaching into older age and wrote directly for that audience. It is valuable because lived professional experience fills a gap science reviews rarely speak to: the mat, the solo session, and the refusal to quit. Aging martial artists under skill and strength demand will benefit most. His results are not what every older trainee should expect, and the book needs more empirical backing — check hard programming claims against [[G-Sources/S04-fragala-nsca-older-adults|Fragala]] and dose evidence in [[G-Sources/S02-borde-dose-response|Borde]]. If you are returning after a long layoff, do not jump to his intensity before [[B-Returning-to-active-lifestyle/index|Returning to an active lifestyle]]. Pair joint care with [[G-Sources/S10-ross-tai-chi-fit-over-60|Ross]].
+This training book for martial artists 50 and older covers solo strength and conditioning (S&C), speed and power work, and injury-aware habits written after Christensen was well past 55. It covers practice from someone who kept training and teaching into older age and wrote directly for that audience. It is valuable because lived professional experience fills a gap science reviews rarely speak to: the mat, the solo session, and the refusal to quit. Aging martial artists under skill and strength demand will benefit most. His results are not what every older trainee should expect, and the book needs more empirical backing — check hard programming claims against [[g-sources/s04-fragala-nsca-older-adults|Fragala]] and dose evidence in [[g-sources/s02-borde-dose-response|Borde]]. If you are returning after a long layoff, do not jump to his intensity before [[b-returning-to-active-lifestyle/index|Returning to an active lifestyle]]. Pair joint care with [[g-sources/s10-ross-tai-chi-fit-over-60|Ross]].
 
 ## See also
 
-- [[G-Sources/S10-ross-tai-chi-fit-over-60|Ross / Tai Chi Fit Over 60]] · [[G-Sources/S04-fragala-nsca-older-adults|Fragala]]
-- [[B-Returning-to-active-lifestyle/index|Returning to an active lifestyle]] · [[G-Sources/S01-mckendry-master-athletes|McKendry]] · [[index|Home]]
+- [[g-sources/s10-ross-tai-chi-fit-over-60|Ross / Tai Chi Fit Over 60]] · [[g-sources/s04-fragala-nsca-older-adults|Fragala]]
+- [[b-returning-to-active-lifestyle/index|Returning to an active lifestyle]] · [[g-sources/s01-mckendry-master-athletes|McKendry]] · [[r2060-stay-capable-after-55/content/g-sources/index|Home]]
 
 ---
 
-**Up:** [[G-Sources/index|Sources]]
+**Up:** [[g-sources/index|Sources]]

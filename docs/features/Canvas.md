@@ -9,11 +9,11 @@ Quartz supports rendering [JSON Canvas](https://jsoncanvas.org) (`.canvas`) file
 > [!note]
 > For information on how to add, remove or configure plugins, see the [[configuration#Plugins|Configuration]] page.
 
-Canvas support is provided by the [[CanvasPage]] plugin. See the plugin page for configuration options and a full list of supported features.
+Canvas support is provided by the [[canvaspage]] plugin. See the plugin page for configuration options and a full list of supported features.
 
 ## Demo
 
-![[Canvas.canvas]]
+![[canvas.canvas]]
 
 ## Customization
 

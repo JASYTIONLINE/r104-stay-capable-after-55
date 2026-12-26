@@ -109,13 +109,13 @@ If `plugin install` consistently fails near the same plugin with `-c 1`, the iss
 ### Notes not showing up
 
 - Check that the file is in the `content/` folder
-- Check that `draft: true` is not set in the frontmatter (the [[RemoveDrafts]] plugin filters these out)
-- If using [[ExplicitPublish]], make sure `publish: true` is set in frontmatter
+- Check that `draft: true` is not set in the frontmatter (the [[removedrafts]] plugin filters these out)
+- If using [[explicitpublish]], make sure `publish: true` is set in frontmatter
 - Check your [[configuration]] `ignorePatterns` to make sure the file path is not excluded
 
 ### Wikilinks not resolving
 
-- Make sure the [[ObsidianFlavoredMarkdown]] plugin is enabled
+- Make sure the [[obsidianflavoredmarkdown]] plugin is enabled
 - Verify the target note exists in your content folder
 - Check for case sensitivity issues in filenames
 

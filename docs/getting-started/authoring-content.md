@@ -34,10 +34,10 @@ Some common frontmatter fields that are natively supported by Quartz:
 - `permalink`: A custom URL for the page that will remain constant even if the path to the file changes.
 - `aliases`: Other names for this note. This is a list of strings.
 - `tags`: Tags for this note.
-- `draft`: Whether to publish the page or not. This is one way to make [[private pages|pages private]] in Quartz.
+- `draft`: Whether to publish the page or not. This is one way to make [[private-pages|pages private]] in Quartz.
 - `date`: A string representing the day the note was published. Normally uses `YYYY-MM-DD` format.
 
-See [[Frontmatter]] for a complete list of frontmatter.
+See [[frontmatter]] for a complete list of frontmatter.
 
 ## Syncing your Content
 
@@ -46,4 +46,4 @@ First, make sure you've [[installation#Setting Up Your GitHub Repository|set up 
 
 ## Customization
 
-Frontmatter parsing for `title`, `tags`, `aliases` and `cssclasses` is a functionality of the [[Frontmatter]] plugin, `date` is handled by the [[CreatedModifiedDate]] plugin and `description` by the [[Description]] plugin. See the plugin pages for customization options.
+Frontmatter parsing for `title`, `tags`, `aliases` and `cssclasses` is a functionality of the [[frontmatter]] plugin, `date` is handled by the [[createdmodifieddate]] plugin and `description` by the [[description]] plugin. See the plugin pages for customization options.

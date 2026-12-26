@@ -23,10 +23,10 @@ plugins:
 
 This part of the configuration concerns anything that can affect the whole site. The following is a list breaking down all the things you can configure:
 
-- `pageTitle`: title of the site. This is also used when generating the [[RSS Feed]] for your site.
+- `pageTitle`: title of the site. This is also used when generating the [[rss-feed]] for your site.
 - `pageTitleSuffix`: a string added to the end of the page title. This only applies to the browser tab title, not the title shown at the top of the page.
-- `enableSPA`: whether to enable [[SPA Routing]] on your site.
-- `enablePopovers`: whether to enable [[popover previews]] on your site.
+- `enableSPA`: whether to enable [[spa-routing]] on your site.
+- `enablePopovers`: whether to enable [[popover-previews]] on your site.
 - `analytics`: what to use for analytics on your site. Values can be
   - `null`: don't use analytics;
   - `{ provider: 'google', tagId: '<your-google-tag>' }`: use Google Analytics;
@@ -45,7 +45,7 @@ This part of the configuration concerns anything that can affect the whole site.
   - You will be prompted to set this during [[create|`npx quartz create`]]. The CLI automatically strips any `https://` or `http://` protocol prefixes and trailing slashes for you.
   - This should also include the subpath if you are [[hosting]] on GitHub pages without a custom domain. For example, if my repository is `jackyzha0/quartz`, GitHub pages would deploy to `https://jackyzha0.github.io/quartz` and the `baseUrl` would be `jackyzha0.github.io/quartz`.
   - Note that Quartz 5 will avoid using this as much as possible and use relative URLs whenever it can to make sure your site works no matter _where_ you end up actually deploying it.
-- `ignorePatterns`: a list of [glob](<https://en.wikipedia.org/wiki/Glob_(programming)>) patterns that Quartz should ignore and not search through when looking for files inside the `content` folder. See [[private pages]] for more details.
+- `ignorePatterns`: a list of [glob](<https://en.wikipedia.org/wiki/Glob_(programming)>) patterns that Quartz should ignore and not search through when looking for files inside the `content` folder. See [[private-pages]] for more details.
 - `theme`: configure how the site looks.
   - `fontOrigin`: where to load fonts from.
     - `"googleFonts"` (default): loads fonts from Google Fonts API. Fastest option, especially with CDN caching enabled.
@@ -62,16 +62,16 @@ This part of the configuration concerns anything that can affect the whole site.
     - `gray`: graph links, heavier borders
     - `darkgray`: body text
     - `dark`: header text and icons
-    - `secondary`: link colour, current [[graph view|graph]] node
-    - `tertiary`: hover states and visited [[graph view|graph]] nodes
-    - `highlight`: internal link background, highlighted text, [[syntax highlighting|highlighted lines of code]]
+    - `secondary`: link colour, current [[graph-view|graph]] node
+    - `tertiary`: hover states and visited [[graph-view|graph]] nodes
+    - `highlight`: internal link background, highlighted text, [[syntax-highlighting|highlighted lines of code]]
     - `textHighlight`: markdown highlighted text background
 
 ## Plugins
 
 You can think of Quartz plugins as a series of transformations over content.
 
-![[quartz transform pipeline.png]]
+![[quartz-transform-pipeline.png]]
 
 ```yaml title="quartz.config.yaml"
 plugins:
@@ -261,7 +261,7 @@ plugins:
 
 You can see a list of all plugins and their configuration options [[tags/plugin|here]].
 
-If you'd like to make your own plugins, see the [[making plugins|making custom plugins]] guide.
+If you'd like to make your own plugins, see the [[making-plugins|making custom plugins]] guide.
 
 ## Fonts
 
@@ -300,4 +300,4 @@ export const layout = await loadQuartzLayout()
 ```
 
 > [!tip]
-> For per-heading font control, self-hosted fonts, or Obsidian theme font bridging, see the [[plugins/Fonts|Fonts]] plugin. It can download Google Fonts at build time and serve them locally with `fontOrigin: selfHosted`, making your site fully self-contained.
+> For per-heading font control, self-hosted fonts, or Obsidian theme font bridging, see the [[plugins/fonts|Fonts]] plugin. It can download Google Fonts at build time and serve them locally with `fontOrigin: selfHosted`, making your site fully self-contained.

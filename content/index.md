@@ -8,18 +8,18 @@ Curator: John Barkle
 
 My mid-40s training plan stopped paying off after 55, and my lifestyle still demands strength. If that sounds familiar, keep reading.
 
-Start with why the old regimen stalls after midlife, what to change first, and how sleep, activity, and nutrition work as one readiness system. The deep receipts live in [[G-Sources/index|G]].
+Start with why the old regimen stalls after midlife, what to change first, and how sleep, activity, and nutrition work as one readiness system. The deep receipts live in [[g-sources/index|G]].
 
 ### Guided path
 
-1. **[[A-Introduction/index|Introduction]]** - You're not 40 anymore  
-2. **[[B-Returning-to-active-lifestyle/index|Returning]]** - Come back without getting hurt  
-3. **[[C-Exercise/index|Exercise]]** - Train hard enough on purpose  
-4. **[[D-Nutrition/index|Nutrition]]** - Fuel for the work  
-5. **[[E-Sleep-and-recovery/index|Sleep and recovery]]** - Protect the work overnight  
-6. **[[F-Takeaways/index|Takeaways]]** - Mid-40s vs after 55: what to keep  
-7. **[[G-Sources/index|Sources]]** - Bibliography and full annotations  
+1. **[[a-introduction/index|Introduction]]** - You're not 40 anymore  
+2. **[[b-returning-to-active-lifestyle/index|Returning]]** - Come back without getting hurt  
+3. **[[c-exercise/index|Exercise]]** - Train hard enough on purpose  
+4. **[[d-nutrition/index|Nutrition]]** - Fuel for the work  
+5. **[[e-sleep-and-recovery/index|Sleep and recovery]]** - Protect the work overnight  
+6. **[[f-takeaways/index|Takeaways]]** - Mid-40s vs after 55: what to keep  
+7. **[[g-sources/index|Sources]]** - Bibliography and full annotations  
 
 ---
 
-**Down:** [[A-Introduction/index|Introduction]] · [[B-Returning-to-active-lifestyle/index|Returning]] · [[C-Exercise/index|Exercise]] · [[D-Nutrition/index|Nutrition]] · [[E-Sleep-and-recovery/index|Sleep and recovery]] · [[F-Takeaways/index|Takeaways]] · [[G-Sources/index|Sources]]
+**Down:** [[a-introduction/index|Introduction]] · [[b-returning-to-active-lifestyle/index|Returning]] · [[c-exercise/index|Exercise]] · [[d-nutrition/index|Nutrition]] · [[e-sleep-and-recovery/index|Sleep and recovery]] · [[f-takeaways/index|Takeaways]] · [[g-sources/index|Sources]]
